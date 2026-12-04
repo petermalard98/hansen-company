@@ -41,6 +41,10 @@ td:last-child{text-align:right;font-weight:700;padding-left:1rem}
 ul{padding-left:1.2rem}li{margin:.4rem 0}
 a{color:inherit;font-weight:700}
 footer{border-top:6px solid;padding-top:1rem;font-size:.85rem}
+.brukere figure{margin:0;padding:1rem 0;border-bottom:2px solid}
+.brukere img{display:block;width:100%;height:auto;border:2px solid}
+.brukere blockquote{margin:.75rem 0 .4rem;font-size:1.4rem;font-weight:700;line-height:1.25}
+.brukere figcaption{font-size:.9rem}
 </style>
 </head>
 <body>
@@ -52,6 +56,16 @@ footer{border-top:6px solid;padding-top:1rem;font-size:.85rem}
 
 <main>
 <section>
+<h2>Dette kan jeg</h2>
+<p>Superbruker av Windows og jobber med IT til daglig. Jeg kan sette opp og konfigurere:</p>
+<ul>
+<li>Programmer: nettleser, skriver, backup, dataspill og mange nyttige verktøy</li>
+<li>Windows: brukerkontoer, oppstart, oppdateringer, drivere og innstillinger som ikke er lette å finne</li>
+<li>Nettverk: wifi, skriver i nettverket og deling mellom PC-er</li>
+</ul>
+</section>
+
+<section>
 <h2>Priser</h2>
 <table>
 <tr><td>Feilsøking</td><td>400 kr første time, deretter 400 kr/t</td></tr>
@@ -59,6 +73,7 @@ footer{border-top:6px solid;padding-top:1rem;font-size:.85rem}
 <tr><td>Oppgradering til Windows 11</td><td>300 kr</td></tr>
 <tr><td>Windows-lisens</td><td>200 kr</td></tr>
 <tr><td>Oppsett av ny PC med flytting av filer</td><td>800 kr</td></tr>
+<tr><td>Oppsett av programmer, innstillinger og nettverk</td><td>400 kr/t</td></tr>
 <tr><td>Opprydding og fjerning av virus</td><td>600 kr</td></tr>
 <tr><td>Bygging av PC, inkl. Windows-lisens</td><td>1 200 kr</td></tr>
 <tr><td>Montering av deler, laptopjobber</td><td>Fra 400 kr</td></tr>
@@ -71,9 +86,36 @@ footer{border-top:6px solid;padding-top:1rem;font-size:.85rem}
 <ul>
 <li>Fastpris dekker ca. 2 timer. Trengs mer tid, avtaler vi det før jeg fortsetter.</li>
 <li>Løses ikke feilen, betaler du bare 400 kr. Finner jeg ikke årsaken, er det gratis.</li>
-<li>Faktura etter jobben.</li>
+<li>Du vil få faktura på epost etter jobben er gjort.</li>
 <li>Feil jeg har gjort, retter jeg gratis.</li>
 </ul>
+</section>
+
+<section class="brukere">
+<h2>Tidligere brukere</h2>
+<!--
+Ny oppføring: kopier blokka under, fyll inn, og fjern "hidden" på <section> over når første oppføring er lagt inn.
+Bilde og sitat er valgfrie hver for seg. Slett linja du ikke bruker.
+Skaler bilde: ffmpeg -i original.jpg -vf scale=800:-2 -q:v 4 img/navn-jobb.jpg
+-->
+<figure>
+<!-- <img src="img/elias-jobb.jpg" alt="Elias Brendeløkken, tidligere bruker" loading="lazy"> -->
+<blockquote>Ny pc og ny windows</blockquote>
+<figcaption>Elias Brendeløkken: Fikk hjelp med å bygge PC-en min og flytte filer. God veiledning og gratis windows, kjører alle mine spill uten problemer.</figcaption>
+</figure>
+
+<figure>
+<!-- <img src="img/vetle-jobb.jpg" alt="Vetle, tidligere bruker" loading="lazy"> -->
+<blockquote>Feilsøking laptop</blockquote>
+<figcaption>Vetle: Johan feilsøkte på laptopen. Rask og effektiv hjelp, fant ut jeg får gratis reperasjon av Elkjøp.</figcaption>
+</figure>
+
+<figure>
+<!-- <img src="img/adrian-jobb.jpg" alt="Adrian, tidligere bruker" loading="lazy"> -->
+<blockquote>Hjelp med virus og laggy pc</blockquote>
+<figcaption>Adrian: pcen min var treg og laggy. Johan hjalp med ny antivirus. Han laget også ny windows uten masse slop.</figcaption>
+</figure>
+
 </section>
 
 <section>
